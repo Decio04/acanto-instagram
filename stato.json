@@ -141,11 +141,15 @@
    "nota": "già su Instagram: completato solo Facebook",
    "fatto": true,
    "errori": 0
-  }
+  },
+  "11_Villa-del-Vascello": {}
  },
- "avvisi": {},
+ "avvisi": {
+  "limite": 1796680380.338747
+ },
  "ultimo_datato": 0,
  "giri": [
+  "2026-12-07 22:52  11_Villa-del-Vascello: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-07 22:51  PUBBLICATO 07_Santa-Maria-della-Vittoria"
  ]
 }
