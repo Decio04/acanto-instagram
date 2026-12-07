@@ -1,0 +1,41 @@
+name: Pubblicazione Instagram e Facebook
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
+
+jobs:
+  pubblica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pubblica il post in programma
+        env:
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          META_API: ${{ secrets.META_API }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python pubblica.py
+      - name: Salva lo stato
+        if: always()
+        run: |
+          git config user.name "acanto-bot"
+          git config user.email "acanto-bot@users.noreply.github.com"
+          git add stato.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "stato $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
+          exit 1
