@@ -142,13 +142,25 @@
    "fatto": true,
    "errori": 0
   },
-  "11_Villa-del-Vascello": {}
+  "11_Villa-del-Vascello": {
+   "pubblicato": {
+    "quando": "2026-12-07T21:52:57+0000",
+    "instagram_id": "17886018003627857",
+    "instagram_link": "https://www.instagram.com/p/DgqcF3aHA-F/",
+    "facebook_id": "1519672351224379_122111059911561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122111059911561143"
+   },
+   "nota": "già su Instagram: completato solo Facebook",
+   "fatto": true,
+   "errori": 0
+  }
  },
  "avvisi": {
   "limite": 1796680380.338747
  },
- "ultimo_datato": 0,
+ "ultimo_datato": 1796680718.4478903,
  "giri": [
+  "2026-12-07 22:58  PUBBLICATO 11_Villa-del-Vascello",
   "2026-12-07 22:52  11_Villa-del-Vascello: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-07 22:51  PUBBLICATO 07_Santa-Maria-della-Vittoria"
  ]
