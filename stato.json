@@ -153,13 +153,15 @@
    "nota": "già su Instagram: completato solo Facebook",
    "fatto": true,
    "errori": 0
-  }
+  },
+  "12_Palazzo-Pallavicini": {}
  },
  "avvisi": {
-  "limite": 1796680380.338747
+  "limite": 1796895636.7914686
  },
  "ultimo_datato": 1796680718.4478903,
  "giri": [
+  "2026-12-10 10:39  12_Palazzo-Pallavicini: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-07 22:58  PUBBLICATO 11_Villa-del-Vascello",
   "2026-12-07 22:52  11_Villa-del-Vascello: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-07 22:51  PUBBLICATO 07_Santa-Maria-della-Vittoria"
