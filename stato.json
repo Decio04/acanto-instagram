@@ -179,13 +179,25 @@
    "nota": "già su Instagram: completato solo Facebook",
    "fatto": true
   },
-  "15_Quirinale-Cortile-d-Onore": {}
+  "15_Quirinale-Cortile-d-Onore": {
+   "pubblicato": {
+    "quando": "2026-12-14T17:13:54+0000",
+    "instagram_id": "18122162038814199",
+    "instagram_link": "https://www.instagram.com/p/Dg79uI8ld7j/",
+    "facebook_id": "1519672351224379_122114325903561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122114325903561143"
+   },
+   "nota": "già su Instagram: completato solo Facebook",
+   "fatto": true,
+   "errori": 0
+  }
  },
  "avvisi": {
   "limite": 1797268437.9736984
  },
- "ultimo_datato": 1796991744.5453537,
+ "ultimo_datato": 1797340897.9284487,
  "giri": [
+  "2026-12-15 14:21  PUBBLICATO 15_Quirinale-Cortile-d-Onore",
   "2026-12-14 18:13  15_Quirinale-Cortile-d-Onore: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-11 13:22  PUBBLICATO 14_Palazzo-Sciarra",
   "2026-12-11 11:54  14_Palazzo-Sciarra: ERRORE 1/3: Errore di Meta (500): An unexpected error has occurred. Please retry your request later. [code 2]",
