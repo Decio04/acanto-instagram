@@ -191,13 +191,25 @@
    "fatto": true,
    "errori": 0
   },
-  "16_Sant-Ivo-alla-Sapienza": {}
+  "16_Sant-Ivo-alla-Sapienza": {
+   "pubblicato": {
+    "quando": "2026-12-16T17:51:42+0000",
+    "instagram_id": "18113468288608356",
+    "instagram_link": "https://www.instagram.com/p/DhBLo2AnG8g/",
+    "facebook_id": "1519672351224379_122114921583561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122114921583561143"
+   },
+   "nota": "già su Instagram: completato solo Facebook",
+   "fatto": true,
+   "errori": 0
+  }
  },
  "avvisi": {
   "limite": 1797443505.3003418
  },
- "ultimo_datato": 1797340897.9284487,
+ "ultimo_datato": 1797465220.696108,
  "giri": [
+  "2026-12-17 00:53  PUBBLICATO 16_Sant-Ivo-alla-Sapienza",
   "2026-12-16 18:51  16_Sant-Ivo-alla-Sapienza: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-15 14:21  PUBBLICATO 15_Quirinale-Cortile-d-Onore",
   "2026-12-14 18:13  15_Quirinale-Cortile-d-Onore: limite di richieste di Meta (code 4), riprovo al prossimo giro",
