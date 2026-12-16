@@ -190,13 +190,15 @@
    "nota": "già su Instagram: completato solo Facebook",
    "fatto": true,
    "errori": 0
-  }
+  },
+  "16_Sant-Ivo-alla-Sapienza": {}
  },
  "avvisi": {
-  "limite": 1797268437.9736984
+  "limite": 1797443505.3003418
  },
  "ultimo_datato": 1797340897.9284487,
  "giri": [
+  "2026-12-16 18:51  16_Sant-Ivo-alla-Sapienza: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-15 14:21  PUBBLICATO 15_Quirinale-Cortile-d-Onore",
   "2026-12-14 18:13  15_Quirinale-Cortile-d-Onore: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-11 13:22  PUBBLICATO 14_Palazzo-Sciarra",
