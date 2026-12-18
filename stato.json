@@ -203,13 +203,25 @@
    "fatto": true,
    "errori": 0
   },
-  "17_Palazzo-Cipolla": {}
+  "17_Palazzo-Cipolla": {
+   "pubblicato": {
+    "quando": "2026-12-18T13:56:25+0000",
+    "instagram_id": "18132660385893655",
+    "instagram_link": "https://www.instagram.com/p/DhF6TY-EReX/",
+    "facebook_id": "1519672351224379_122115604443561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122115604443561143"
+   },
+   "nota": "già su Instagram: completato solo Facebook",
+   "fatto": true,
+   "errori": 0
+  }
  },
  "avvisi": {
   "limite": 1797602189.279324
  },
- "ultimo_datato": 1797465220.696108,
+ "ultimo_datato": 1797619429.3807871,
  "giri": [
+  "2026-12-18 19:43  PUBBLICATO 17_Palazzo-Cipolla",
   "2026-12-18 14:55  17_Palazzo-Cipolla: limite di richieste di Meta (code 4), riprovo al prossimo giro",
   "2026-12-17 00:53  PUBBLICATO 16_Sant-Ivo-alla-Sapienza",
   "2026-12-16 18:51  16_Sant-Ivo-alla-Sapienza: limite di richieste di Meta (code 4), riprovo al prossimo giro",
