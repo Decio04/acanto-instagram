@@ -225,13 +225,25 @@
    },
    "fatto": true,
    "errori": 0
+  },
+  "20_Palazzo-Koch-Piazza-Esedra": {
+   "pubblicato": {
+    "quando": "2026-12-23T14:47:21+00:00",
+    "instagram_id": "18159307702526593",
+    "instagram_link": "https://www.instagram.com/p/DhS4EeWjWQI/",
+    "facebook_id": "1519672351224379_122117389371561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122117389371561143"
+   },
+   "fatto": true,
+   "errori": 0
   }
  },
  "avvisi": {
   "limite": 1797602189.279324
  },
- "ultimo_datato": 1797861278.7636118,
+ "ultimo_datato": 1798037256.0559664,
  "giri": [
+  "2026-12-23 15:46  PUBBLICATO 20_Palazzo-Koch-Piazza-Esedra",
   "2026-12-21 14:53  PUBBLICATO 19_Basilica-della-Madonna-della-Neve",
   "2026-12-18 19:43  PUBBLICATO 17_Palazzo-Cipolla",
   "2026-12-18 14:55  17_Palazzo-Cipolla: limite di richieste di Meta (code 4), riprovo al prossimo giro",
