@@ -247,13 +247,25 @@
    },
    "fatto": true,
    "errori": 0
+  },
+  "22_San-Salvatore-in-Lauro": {
+   "pubblicato": {
+    "quando": "2026-12-28T16:17:36+00:00",
+    "instagram_id": "18134880979967769",
+    "instagram_link": "https://www.instagram.com/p/Dhf6ZWfm4Xo/",
+    "facebook_id": "1519672351224379_122119192545561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122119192545561143"
+   },
+   "fatto": true,
+   "errori": 0
   }
  },
  "avvisi": {
   "limite": 1797602189.279324
  },
- "ultimo_datato": 1798210229.4307358,
+ "ultimo_datato": 1798474671.329298,
  "giri": [
+  "2026-12-28 17:16  PUBBLICATO 22_San-Salvatore-in-Lauro",
   "2026-12-25 15:49  PUBBLICATO 21_LUMSA-Passetto-di-Borgo",
   "2026-12-23 15:46  PUBBLICATO 20_Palazzo-Koch-Piazza-Esedra",
   "2026-12-21 14:53  PUBBLICATO 19_Basilica-della-Madonna-della-Neve",
