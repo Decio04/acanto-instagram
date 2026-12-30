@@ -258,13 +258,25 @@
    },
    "fatto": true,
    "errori": 0
+  },
+  "23_Acquedotto-Claudio": {
+   "pubblicato": {
+    "quando": "2026-12-30T09:57:52+00:00",
+    "instagram_id": "18281493157305955",
+    "instagram_link": "https://www.instagram.com/p/DhkYib0gL_g/",
+    "facebook_id": "1519672351224379_122119744257561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122119744257561143"
+   },
+   "fatto": true,
+   "errori": 0
   }
  },
  "avvisi": {
   "limite": 1797602189.279324
  },
- "ultimo_datato": 1798474671.329298,
+ "ultimo_datato": 1798624682.506781,
  "giri": [
+  "2026-12-30 10:57  PUBBLICATO 23_Acquedotto-Claudio",
   "2026-12-28 17:16  PUBBLICATO 22_San-Salvatore-in-Lauro",
   "2026-12-25 15:49  PUBBLICATO 21_LUMSA-Passetto-di-Borgo",
   "2026-12-23 15:46  PUBBLICATO 20_Palazzo-Koch-Piazza-Esedra",
