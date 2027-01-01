@@ -269,13 +269,25 @@
    },
    "fatto": true,
    "errori": 0
+  },
+  "24_Palazzo-Poli": {
+   "pubblicato": {
+    "quando": "2027-01-01T16:08:00+00:00",
+    "instagram_id": "17981346129180602",
+    "instagram_link": "https://www.instagram.com/p/DhqMeUDkU5b/",
+    "facebook_id": "1519672351224379_122120419827561143",
+    "facebook_link": "https://www.facebook.com/1519672351224379_122120419827561143"
+   },
+   "fatto": true,
+   "errori": 0
   }
  },
  "avvisi": {
   "limite": 1797602189.279324
  },
- "ultimo_datato": 1798624682.506781,
+ "ultimo_datato": 1798819688.438446,
  "giri": [
+  "2027-01-01 17:07  PUBBLICATO 24_Palazzo-Poli",
   "2026-12-30 10:57  PUBBLICATO 23_Acquedotto-Claudio",
   "2026-12-28 17:16  PUBBLICATO 22_San-Salvatore-in-Lauro",
   "2026-12-25 15:49  PUBBLICATO 21_LUMSA-Passetto-di-Borgo",
